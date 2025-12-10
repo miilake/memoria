@@ -1,0 +1,5 @@
+{
+  "name": "Memoria - AI 智能背单词",
+  "description": "一款基于 Gemini 的智能词汇记忆应用。具有间隔重复记忆、基于话题的单词生成和持久化进度跟踪功能。",
+  "requestFramePermissions": []
+}
